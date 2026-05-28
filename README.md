@@ -1,5 +1,9 @@
 # WGT-LDP
-This is the code repository for our paper "Continuous Publication of Weighted Graphs with Local Differential Privacy" to appear in VLDB '25. 
+This paper is published at VLDB 2025. This repository contains the code for the manuscript:
+
+> [Continuous Publication of Weighted Graphs with Local Differential Privacy](https://dl.acm.org/doi/pdf/10.14778/3749646.3749688)
+>
+
 ## Requirements
 To run the experiments in this repository, you need *numpy*, *networkx*, *scikit-learn*. You can install all the packages is through conda and pip:
 ```python
